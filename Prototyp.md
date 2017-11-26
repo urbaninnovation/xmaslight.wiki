@@ -1,1 +1,1 @@
-![Prototyp](https://photos.app.google/k2Zr42ipksW1l4q82)
+![](https://photos.app.goo.gl/NyhAI5rBh5Yb58p82)
