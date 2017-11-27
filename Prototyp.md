@@ -1,1 +1,1 @@
-![](https://photos.google.com/share/AF1QipP2iJIarmvD5le7JjrMZiOlInxx_-HX3uXwnT6neY_xe5wbCfZ3dea8B786nnX6HA?key=RFdCc01TbVByendoSkNteVc0cjhIZHJrLUpoMzFB)
+![](https://photos.google.com/share/AF1QipP2iJIarmvD5le7JjrMZiOlInxx_-HX3uXwnT6neY_xe5wbCfZ3dea8B786nnX6HA/photo/AF1QipOddTmGjz6wDGs2tqhd6KWrLXd-L8YrVF9t3zUN?key=RFdCc01TbVByendoSkNteVc0cjhIZHJrLUpoMzFB)
