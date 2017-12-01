@@ -1,1 +1,15 @@
 Welcome to the xmaslight wiki!
+
+Hardware:
+https://shop.pimoroni.de/collections/raspberry-pi-zero-zubehor/products/zero-lipo
+https://pinout.xyz/pinout/zero_lipo
+
+Software:
+https://www.heroku.com/
+https://socket.io/get-started/chat/
+
+Linux:
+https://softwarebakery.com/shrinking-images-on-linux
+https://unix.stackexchange.com/questions/204970/clone-linux-user-copy-user-based-on-another-one
+https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=75137 (restart network)
+https://www.jeffgeerling.com/blogs/jeff-geerling/controlling-pwr-act-leds-raspberry-pi
