@@ -1,4 +1,3 @@
-Welcome to the xmaslight wiki!
 
 Hardware:  
 https://shop.pimoroni.de/collections/raspberry-pi-zero-zubehor/products/zero-lipo
