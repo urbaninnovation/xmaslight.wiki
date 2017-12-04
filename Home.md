@@ -4,10 +4,12 @@ Foto-Album zum Projekt: https://photos.app.goo.gl/4OFRBBFijTNZjudT2
 ### Hardware 
 - https://shop.pimoroni.de/collections/raspberry-pi-zero-zubehor/products/zero-lipo
 - https://pinout.xyz/pinout/zero_lipo
+- Drehencoder Beispiel: https://www.modmypi.com/blog/how-to-use-a-rotary-encoder-with-the-raspberry-pi
 
 ### Software
 - https://www.heroku.com/
 - https://socket.io/get-started/chat/
+- Drehencoder Beispiel: https://www.modmypi.com/blog/how-to-use-a-rotary-encoder-with-the-raspberry-pi
 
 ### Linux
 - https://softwarebakery.com/shrinking-images-on-linux
