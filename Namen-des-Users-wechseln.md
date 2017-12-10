@@ -29,5 +29,6 @@ sven> in der wpa_supplicant.conf
 Nils> ok, dann suche ich noch mal
 sven> interfaces für IP, wpa für Kennwort
 Nils>
+sven> sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
 
