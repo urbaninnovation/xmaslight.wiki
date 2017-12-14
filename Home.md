@@ -11,6 +11,7 @@ Foto-Album zum Projekt: https://photos.app.goo.gl/4OFRBBFijTNZjudT2
 - https://xmaslight.herokuapp.com
 - https://socket.io/get-started/chat/
 - Drehencoder Beispiel: https://www.modmypi.com/blog/how-to-use-a-rotary-encoder-with-the-raspberry-pi
+- https://github.com/andrewn/raspi-rotary-encoder
 - https://rakujira.jp/projects/iro/ (color picker)
 
 ### Linux
